@@ -1,0 +1,34 @@
+{
+  "name": "web-agent-readiness-auditor",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Apify Actor that audits websites for llms.txt, GEO, AI crawler access, structured data, and agentic web readiness. Pure Node.js runtime with a zero-dependency local CLI fallback.",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test",
+    "test:auditor": "node --test test/auditor.test.mjs",
+    "check:syntax": "node --check src/auditor.js && node --check src/main.js && node --check test/auditor.test.mjs",
+    "check": "npm run check:syntax && node --test test/auditor.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.0.0"
+  },
+  "keywords": [
+    "apify",
+    "actor",
+    "llms-txt",
+    "geo",
+    "generative-engine-optimization",
+    "ai-seo",
+    "agent-readiness",
+    "robots-txt",
+    "json-ld",
+    "mcp"
+  ]
+}
